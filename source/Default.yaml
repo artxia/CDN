@@ -34,6 +34,9 @@ payload:
   - DOMAIN-SUFFIX,anyrouter.top
   - DOMAIN-SUFFIX,ai.hyper.nyc.mn
   - DOMAIN-SUFFIX,pincong.rocks
+  - DOMAIN-SUFFIX,rednote.com
+  - DOMAIN-SUFFIX,rednotecdn.com
+  - DOMAIN-SUFFIX,rnote.com
   
 #  - DOMAIN-KEYWORD,telegram
 #  - IP-CIDR,109.239.140.0/24
