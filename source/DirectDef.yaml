@@ -36,6 +36,7 @@ payload:
   - DOMAIN-SUFFIX,gw.luketv.tv
   - DOMAIN-SUFFIX,chat.luketv.tv
   - DOMAIN-SUFFIX,tbvideo.alicdn.com
+  - DOMAIN-SUFFIX,game.zjp.cc
 
   - IP-CIDR,154.17.231.24/20
   - IP-CIDR,154.12.51.165/20
